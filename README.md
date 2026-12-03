@@ -48,7 +48,7 @@ The objective of this project was to explore e-commerce data, identify business 
 1. `ecommerce_dataset_10000.xlsx` contains the original dataset.
 2. `CEO_Dashboard_Interactive.html` contains the interactive dashboard.
 3. `PowerBI_CEO_Dashboard_Starter_Kit.zip` contains supporting Power BI files.
-4. `Ekran Görüntüsü (267).png` contains the dashboard preview.
+4. `dashboard (267).png` contains the dashboard preview.
 
 ## Author
 
